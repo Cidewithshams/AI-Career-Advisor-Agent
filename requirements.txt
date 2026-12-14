@@ -1,6 +1,5 @@
 streamlit>=1.42.0
-crewai[litellm]>=1.15.23,<2.0.0
+crewai>=1.15.0,<2.0.0
 groq>=0.18.0
 ddgs>=9.0.0
 requests>=2.32.0
-onnxruntime>=1.18.0
